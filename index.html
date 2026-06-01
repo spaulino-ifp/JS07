@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS07</title>
+    <style>
+        body{
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            font-size: rem;
+        }
+        #sol{
+            width: 2rem;
+            height: 2rem;
+            border-radius: 50%;
+            background-color: orange;
+            float: left;
+            margin:1rem;
+            
+        }
+        #lluna{
+            width: 2rem;
+            height: 2rem;
+            border-radius: 50%;
+            box-shadow: 0.5rem 0rem  0 silver;
+            float: left;
+            margin:1rem;
+        }
+        ul{
+            display: inline-block;
+            margin:0rem;
+            float: right;
+
+        }
+        li{
+            display: inline-block;
+            margin: 1rem;
+            font-size: 2rem;
+
+        }
+        #txt{
+            width:40rem ;
+            margin: 3rem auto 1rem  auto;
+        }
+    </style>
+</head>
+<body>
+    <div id="sol"></div>
+    <div id="lluna"></div>
+    <ul>
+        <li id="a">A</li>
+        <li id="aa">AA</li>
+        <li id="aaa">AAA</li>
+    </ul>
+    <p id="txt">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Laborum optio perferendis repellendus rerum, illo ex aperiam dolorum doloremque iusto ipsa earum corrupti. Et earum quasi, distinctio excepturi temporibus explicabo beatae.
+    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Laborum optio perferendis repellendus rerum, illo ex aperiam dolorum doloremque iusto ipsa earum corrupti. Et earum quasi, distinctio excepturi temporibus explicabo beatae.
+    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Laborum optio perferendis repellendus rerum, illo ex aperiam dolorum doloremque iusto ipsa earum corrupti. Et earum quasi, distinctio excepturi temporibus explicabo beatae.
+    </p>
+</body>
+    <script type=" text/javascript" language="javascript">
+        // definim els events
+            document.getElementById('sol').addEventListener('click',blanc);
+            document.getElementById('lluna').addEventListener('click',negre);
+
+
+        //  creem les funcions
+
+        function blanc() {
+            document.body.style.backgroundColor="white";
+            document.getElementById('txt').style.color="black";
+           
+        }
+
+        function negre(){
+            document.body.style.backgroundColor="black";
+            document.getElementById('txt').style.color="white";
+    
+        }
+    
+    </script>
+</html>
